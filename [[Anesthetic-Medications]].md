@@ -80,7 +80,3 @@ Pharmaceutical terminology for anesthetic agents, including administration proto
 3. **Route Emphasis**: Clear administration method documentation  
 4. **Cultural Adaptation**: Phrases for Latin American patients  
 
-Would you like me to:  
-1. Add a table comparing drug classes?  
-2. Include emergency reversal agents?  
-3. Provide EPIC/EMR compatibility notes?
