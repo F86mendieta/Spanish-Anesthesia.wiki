@@ -7,12 +7,12 @@
 Navigate to your assigned terms using these links:  
 - [**Symptoms & History**]([[SymptomsHistory]])
 - [**Procedures & Monitoring**]([[Procedures-and-Monitoring]])  
-- [**Anesthetic Medications**](/Anesthetic-Medications)  
-- [**Risks & Complications**](/Risks-and-Complications)  
-- [**Patient FAQs**](/Patient-FAQs)  
-- [**Informed Consent**](/Informed-Consent)  
-- [**Allergies & Reactions**](/Allergies-and-Reactions)  
-- [**Postoperative Care**](/Postoperative-Care)  
+- [**Anesthetic Medications**]([[Anesthetic-Medications]])  
+- [**Risks & Complications**]([[Risks-and-Complications]])  
+- [**Patient FAQs**]([[Patient-FAQs]])  
+- [**Informed Consent**]([[Informed-Consent]])  
+- [**Allergies & Reactions**]([[Allergies-and-Reactions]])  
+- [**Postoperative Care**]([[Postoperative-Care]])  
 
 ---
 
