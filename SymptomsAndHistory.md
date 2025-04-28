@@ -1,4 +1,4 @@
-# Symptoms & History
+# SymptomsAndHistory
 
 ## Introduction
 This section covers patient-reported symptoms and medical history terms commonly encountered in preoperative assessments. Focus on clear, patient-friendly language while maintaining medical accuracy.
