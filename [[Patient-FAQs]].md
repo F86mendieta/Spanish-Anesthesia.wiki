@@ -1,6 +1,4 @@
-Here's the complete **"Patient FAQs"** wiki page designed for authentic patient-provider communication in Latin American clinical settings:
 
-```markdown
 # Patient Frequently Asked Questions
 
 ## Introduction  
