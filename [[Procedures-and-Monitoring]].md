@@ -33,26 +33,34 @@ This section covers essential anesthesia procedures and monitoring terminology. 
 **Definition**: [English]  
 **Example**: *"[Spanish sentence with clinical context]."*  
 **Note**: [Cultural/technical tip]  
+```
 
+### Alphabetical Guidelines  
+1. Order by first letter of the **main noun**  
+   - Correct: `catéter venoso central` (under C)  
+   - Incorrect: `colocación de catéter...` (would be under C)  
+2. For identical terms, sort by the next word  
 
+### Example Student Entry  
+```markdown
+## catéter epidural  
+**Definition**: Epidural catheter  
+**Example**: *"El catéter epidural proporcionará analgesia durante 48 horas."*  
+**Note**: Some patients may fear paralysis - explain it's temporary numbness.
+```
 
-Quick Reference
-◾ Audio Help: [Forvo Medical Spanish](https://forvo.com/languages/es/)
-◾ Abbreviations:
+---
 
-IV = intravenoso
-
-ECG = electrocardiograma
-◾ Report Issues: @F86mendieta
-
+## Quick Reference  
+◾ **Audio Help**: [Forvo Medical Spanish](https://forvo.com/languages/es/)  
+◾ **Abbreviations**:  
+  - IV = intravenoso  
+  - ECG = electrocardiograma  
+◾ **Report Issues**: @F86mendieta  
+```
 
 **Key Features:**  
 1. **Clinical Focus**: Examples reflect real OR communication  
 2. **Cultural Integration**: Notes address Latin American patient perspectives  
 3. **Error Prevention**: Clear alphabetical sorting rules  
 4. **Technical Accuracy**: Approved terms from your original list  
-
-Would you like me to:  
-1. Provide the Spanish audio recordings for the examples?  
-2. Create a parallel English version for reference?  
-3. Adjust any terminology for specific regional preferences?
