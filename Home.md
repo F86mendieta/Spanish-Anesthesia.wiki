@@ -6,7 +6,7 @@
 ## 📂 Categories  
 Navigate to your assigned terms using these links:  
 - [**Symptoms & History**]([[SymptomsHistory]])
-- [**Procedures & Monitoring**](/Procedures-and-Monitoring)  
+- [**Procedures & Monitoring**]([[Procedures-and-Monitoring]])  
 - [**Anesthetic Medications**](/Anesthetic-Medications)  
 - [**Risks & Complications**](/Risks-and-Complications)  
 - [**Patient FAQs**](/Patient-FAQs)  
