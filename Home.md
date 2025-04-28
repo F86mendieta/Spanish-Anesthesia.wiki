@@ -5,7 +5,7 @@
 
 ## 📂 Categories  
 Navigate to your assigned terms using these links:  
-- [**Symptoms & History**](/Symptoms_and_History)
+- [**Symptoms & History**]([Symptoms_and_History](https://github.com/F86mendieta/Spanish-Anesthesia/wiki/Symptoms_and_History))
 - [**Procedures & Monitoring**](/Procedures-and-Monitoring)  
 - [**Anesthetic Medications**](/Anesthetic-Medications)  
 - [**Risks & Complications**](/Risks-and-Complications)  
